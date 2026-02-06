@@ -1,0 +1,14 @@
+{
+  "workflow_type": "single",
+  "agents": [
+    {
+      "name": "Greeting Generator Agent",
+      "agent_id": "698606ba4960d911281c76b7",
+      "node_id": "greeting_generator_agent",
+      "type": "single",
+      "description": "Analyzes recipient details (name, title, company, relationship history) and communication context to generate professionally appropriate greetings with tailored opening lines and icebreakers. Adapts tone between formal executive and professional client styles."
+    }
+  ],
+  "created_at": "2026-02-06T00:00:00Z",
+  "status": "complete"
+}

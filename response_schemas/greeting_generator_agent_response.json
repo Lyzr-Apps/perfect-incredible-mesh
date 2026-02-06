@@ -1,0 +1,52 @@
+{
+  "agent_name": "Greeting Generator Agent",
+  "agent_id": "698606ba4960d911281c76b7",
+  "agent_purpose": "greeting_generator",
+  "description": "Generates professionally appropriate greetings with tailored opening lines and icebreakers based on recipient details and communication context",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "greeting": "string",
+      "opening_line": "string",
+      "icebreaker": "string",
+      "tone_used": "string",
+      "communication_type": "string"
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "greeting": "Dear Mr. Smith,",
+      "opening_line": "I hope this message finds you well. Reflecting on our successful meeting last quarter regarding TechCorp's expansion plans, I am eager to discuss further developments.",
+      "icebreaker": "Have there been any recent advancements in your expansion initiative that you're particularly excited about?",
+      "tone_used": "formal_executive",
+      "communication_type": "email"
+    },
+    "metadata": {
+      "agent_name": "Greeting Generator Agent",
+      "timestamp": "2023-11-27T09:58:05Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-06T15:21:23.628577",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "greeting": "Dear Mr. Smith,",
+      "opening_line": "I hope this message finds you well. Reflecting on our successful meeting last quarter regarding TechCorp's expansion plans, I am eager to discuss further developments.",
+      "icebreaker": "Have there been any recent advancements in your expansion initiative that you're particularly excited about?",
+      "tone_used": "formal_executive",
+      "communication_type": "email"
+    },
+    "metadata": {
+      "agent_name": "Greeting Generator Agent",
+      "timestamp": "2023-11-27T09:58:05Z"
+    }
+  },
+  "test_passed": true
+}

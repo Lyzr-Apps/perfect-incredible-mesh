@@ -1,0 +1,24 @@
+{
+  "agent_name": "Greeting Generator Agent",
+  "agent_id": "698606ba4960d911281c76b7",
+  "test_message": "Generate a greeting for John Smith, CEO at TechCorp. We had a successful meeting last quarter about their expansion plans. Context: Formal Executive, Email.",
+  "expected_purpose": "assistant",
+  "timestamp": "2026-02-06T15:21:23.628073",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "success",
+    "result": {
+      "greeting": "Dear Mr. Smith,",
+      "opening_line": "I hope this message finds you well. Reflecting on our successful meeting last quarter regarding TechCorp's expansion plans, I am eager to discuss further developments.",
+      "icebreaker": "Have there been any recent advancements in your expansion initiative that you're particularly excited about?",
+      "tone_used": "formal_executive",
+      "communication_type": "email"
+    },
+    "metadata": {
+      "agent_name": "Greeting Generator Agent",
+      "timestamp": "2023-11-27T09:58:05Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"success\",\n  \"result\": {\n    \"greeting\": \"Dear Mr. Smith,\",\n    \"opening_line\": \"I hope this message finds you well. Reflecting on our successful meeting last quarter regarding TechCorp's expansion plans, I am eager to discuss further developments.\",\n    \"icebreaker\": \"Have there been any recent advancements in your expansion initiative that you're particularly excited about?\",\n    \"tone_used\": \"formal_executive\",\n    \"communication_type\": \"email\"\n  },\n  \"metadata\": {\n    \"agent_name\": \"Greeting Generator Agent\",\n    \"timestamp\": \"2023-11-27T09:58:05Z\"\n  }\n}"
+}

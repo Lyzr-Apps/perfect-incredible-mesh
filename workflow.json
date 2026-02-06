@@ -1,0 +1,33 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "User Input",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "greeting_generator_agent",
+      "type": "Agent",
+      "label": "Greeting Generator Agent",
+      "nodeCategory": "agent",
+      "agent_id": "698606ba4960d911281c76b7"
+    },
+    {
+      "id": "output_node",
+      "type": "Output",
+      "label": "Generated Greeting",
+      "nodeCategory": "end"
+    }
+  ],
+  "edges": [
+    {
+      "source": "input_node",
+      "target": "greeting_generator_agent"
+    },
+    {
+      "source": "greeting_generator_agent",
+      "target": "output_node"
+    }
+  ]
+}
